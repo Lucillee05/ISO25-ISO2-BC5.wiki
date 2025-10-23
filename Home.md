@@ -2,16 +2,16 @@
    <img width="708" height="152" alt="image" src="https://github.com/user-attachments/assets/fd813529-b066-49db-8b4e-89f41cd87e25" />
 
 ## Miembros del equipo
-Manuel Martín Tembleque García Serrano
+* Manuel Martín Tembleque García Serrano
 
-Roberto Martinez Terriza
+* Roberto Martinez Terriza
 
-Noelia Palomino Sánchez-Crespo 
+* Noelia Palomino Sánchez-Crespo 
 
-Lucía Solís González
+* Lucía Solís González
 
-Carlos Soto Paramio
+* Carlos Soto Paramio
 
-Mariam Tamayo Sánchez
+* Mariam Tamayo Sánchez
 
 
