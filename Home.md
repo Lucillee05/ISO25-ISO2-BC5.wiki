@@ -4,7 +4,7 @@
 ## Miembros del equipo
 * Lucía Solís González -- Coordinadora
 
-* Mariam Tamayo Sánchez -- Secretaria 
+* Mariam Tamayo Sánchez 
 
 * Manuel Martín Tembleque García Serrano --
 
