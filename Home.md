@@ -12,7 +12,7 @@
 
 * Mariam Tamayo Sánchez -- Responsable de documentación y autoevaluación
 
-* Carlos Soto Paramio -- Diseñador
+* Carlos Soto Paramio -- Diseñador de arquitectura 
 
 
 ## Objetivo del proyecto
