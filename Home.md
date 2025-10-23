@@ -2,17 +2,17 @@
    <img width="708" height="152" alt="image" src="https://github.com/user-attachments/assets/fd813529-b066-49db-8b4e-89f41cd87e25" />
 
 ## Miembros del equipo
-* Lucía Solís González -- Coordinadora
+* Lucía Solís González -- Coordinadora y gestora del proyecto
 
-* Mariam Tamayo Sánchez 
+* Manuel Martín Tembleque García Serrano -- Responsable de configuración 
 
-* Manuel Martín Tembleque García Serrano --
+* Roberto Martinez Terriza -- Analista funcional 
 
-* Roberto Martinez Terriza
+* Noelia Palomino Sánchez-Crespo -- Responsable de calidad 
 
-* Noelia Palomino Sánchez-Crespo 
+* Mariam Tamayo Sánchez -- Responsable de documentación y autoevaluación
 
-* Carlos Soto Paramio
+* Carlos Soto Paramio -- Diseñador
 
 
 ## Objetivo del proyecto
