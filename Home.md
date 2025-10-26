@@ -27,6 +27,6 @@ El proyecto busca que el equipo de desarrollo planifique, diseñe, implemente, p
 En conjunto, el trabajo tiene como finalidad poner en práctica los conocimientos teóricos de Ingeniería del Software II, fomentando la colaboración, la trazabilidad del desarrollo y la aplicación de buenas prácticas en el ciclo de vida del software.
 
 
-##🔗 Enlaces a Nuestros Documentos y Recursos
+🔗 Enlaces a Nuestros Documentos y Recursos
 
 
