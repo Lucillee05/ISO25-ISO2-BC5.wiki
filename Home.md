@@ -2,7 +2,6 @@
    <img width="708" height="152" alt="image" src="https://github.com/user-attachments/assets/fd813529-b066-49db-8b4e-89f41cd87e25" />
 
 ## 👥 Miembros del equipo
-## # 
     👤 Nombre           |             🎯 Rol
 Lucía Solís González| Coordinadora y gestora del proyecto
 
