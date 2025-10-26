@@ -6,7 +6,7 @@
 <body>
 <!--StartFragment-->
 👤 Nombre | 🎯 Rol
--- | --
+
 Lucía Solís González| Coordinadora y gestora del proyecto
 
 Manuel Martín Tembleque García Serrano |  Responsable de configuración
