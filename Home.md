@@ -2,10 +2,8 @@
    <img width="708" height="152" alt="image" src="https://github.com/user-attachments/assets/fd813529-b066-49db-8b4e-89f41cd87e25" />
 
 ## 👥 Miembros del equipo
-<html>
-<body>
-<!--StartFragment-->
-👤 Nombre | 🎯 Rol
+
+    👤 Nombre           |             🎯 Rol
 
 Lucía Solís González| Coordinadora y gestora del proyecto
 
@@ -19,9 +17,7 @@ Mariam Tamayo Sánchez |  Responsable de documentación y autoevaluación
 
 Carlos Soto Paramio | Diseñador de arquitectura 
 
-<!--EndFragment-->
-</body>
-</html>
+
 
 ## Objetivo del proyecto
 El objetivo de este trabajo es simular el desarrollo completo de un proyecto de software aplicando el Proceso Unificado de Desarrollo (PUD), mediante la creación de un sistema integral de gestión bibliotecaria para la Biblioteca de la Universidad de Castilla-La Mancha.
