@@ -4,7 +4,6 @@
 ## 👥 Miembros del equipo
 ## # 
     👤 Nombre           |             🎯 Rol
-
 Lucía Solís González| Coordinadora y gestora del proyecto
 
 Manuel Martín Tembleque García Serrano |  Responsable de configuración
@@ -16,7 +15,6 @@ Noelia Palomino Sánchez-Crespo| Responsable de calidad
 Mariam Tamayo Sánchez |  Responsable de documentación y autoevaluación
 
 Carlos Soto Paramio | Diseñador de arquitectura 
-
 
 
 ## Objetivo del proyecto
