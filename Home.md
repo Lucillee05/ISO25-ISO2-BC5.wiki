@@ -3,9 +3,13 @@
 
 ## Historia
 2025/26
+
 Ingeniería del Software II
+
 UCLM – Escuela Superior de Informática
+
 Grupo: BC5 Repositorio: 2025-ISO2-BC5
+
 
 Este directorio contiene todos los documentos oficiales y entregas teóricas del proyecto Gestión de Biblioteca Universitaria, realizado en la asignatura Ingeniería del Software II (Curso 2025/26)en la Escuela Superior de Informática (UCLM).
 
