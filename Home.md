@@ -2,6 +2,14 @@
    <img width="708" height="152" alt="image" src="https://github.com/user-attachments/assets/fd813529-b066-49db-8b4e-89f41cd87e25" />
 
 ## Historia
+2025/26
+Ingeniería del Software II
+UCLM – Escuela Superior de Informática
+Grupo: BC5 Repositorio: 2025-ISO2-BC5
+
+Este directorio contiene todos los documentos oficiales y entregas teóricas del proyecto Gestión de Biblioteca Universitaria, realizado en la asignatura Ingeniería del Software II (Curso 2025/26)en la Escuela Superior de Informática (UCLM).
+
+El objetivo de esta carpeta es centralizar toda la documentación relacionada con la planificación, reuniones, iteraciones y entregas teóricas del proyecto.
 
 ## 👥 Miembros del equipo
     👤 Nombre           |             🎯 Rol
@@ -33,14 +41,6 @@ En conjunto, el trabajo tiene como finalidad poner en práctica los conocimiento
 
 Proyecto ISO II – Gestión de Biblioteca Universitaria
 
-2025/26
-Ingeniería del Software II
-UCLM – Escuela Superior de Informática
-Grupo: BC5 Repositorio: 2025-ISO2-BC5
-
-Este directorio contiene todos los documentos oficiales y entregas teóricas del proyecto Gestión de Biblioteca Universitaria, realizado en la asignatura Ingeniería del Software II (Curso 2025/26)en la Escuela Superior de Informática (UCLM).
-
-El objetivo de esta carpeta es centralizar toda la documentación relacionada con la planificación, reuniones, iteraciones y entregas teóricas del proyecto.
 
 Bloque 1 – Planificación y Ejecución con el PUD
 
