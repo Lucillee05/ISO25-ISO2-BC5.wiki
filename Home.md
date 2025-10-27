@@ -39,7 +39,7 @@ En conjunto, el trabajo tiene como finalidad poner en práctica los conocimiento
 
     📄 Documento      |       🔗Enlace 
 
-Proyecto ISO II – Gestión de Biblioteca Universitaria
+##Proyecto ISO II – Gestión de Biblioteca Universitaria
 
 
 Bloque 1 – Planificación y Ejecución con el PUD
