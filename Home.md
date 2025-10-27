@@ -57,6 +57,9 @@ Aquí se incluyen todos los documentos del Bloque 1: planificación, actas, iter
 
 | Autoevaluación y experiencia | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) |
 
+
+
+
 Fases e hitos del PUD El PUD se estructura en cuatro fases principales, cada una con objetivos, actividades y entregables específicos:
 Fase | Hito
 Inicio | Definición del alcance del proyecto, requisitos principales y estimación inicial de costes. Elaboración | Diseño de la arquitectura general del sistema y validación de los casos de uso críticos. Construcción | Desarrollo de los módulos principales del sistema (casos de uso funcionales). Transición | Integración final, ejecución de pruebas globales y despliegue del sistema.
