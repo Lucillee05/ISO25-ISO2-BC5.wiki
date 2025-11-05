@@ -13,17 +13,17 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 
 ## 👥 Miembros del equipo
     👤 Nombre           |             🎯 Rol
-Lucía Solís González     |   Coordinadora y gestora del proyecto
+Lucía Solís González     |   Coordinadora del proyecto | Gestora de requisitos y análisis
 
-Manuel Martín Tembleque García Serrano   |   Responsable de configuración
+Manuel Martín Tembleque García Serrano   |   Gestor de configuración y Tester
 
-Roberto Martinez Terriza    |   Analista funcional
+Roberto Martinez Terriza    |   Soporte técnico y Tester
 
-Noelia Palomino Sánchez-Crespo   |   Responsable de calidad 
+Noelia Palomino Sánchez-Crespo   |   Gestora de requisitos y análisis
 
-Mariam Tamayo Sánchez  |  Responsable de documentación y autoevaluación
+Mariam Tamayo Sánchez  |  Diseñadora e implementadora
 
-Carlos Soto Paramio    |   Diseñador de arquitectura 
+Carlos Soto Paramio    |  Diseñador e implementador
 
 
 ## Objetivo del proyecto
