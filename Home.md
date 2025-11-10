@@ -39,6 +39,12 @@ En conjunto, el trabajo tiene como finalidad poner en práctica los conocimiento
 
     📄 Documento      |       🔗Enlace 
 
+[Entrega Iso bloque 1](https://docs.google.com/document/d/1eDkTD5eBkEcUeZmzGameOZZz4cxnqbNmn0gnK-LqOq8/edit?usp=sharing)
+
+[Excel ]( https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true)
+
+
+
 ## Proyecto ISO II – Gestión de Biblioteca Universitaria
 
 
