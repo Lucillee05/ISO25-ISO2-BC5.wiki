@@ -15,15 +15,17 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
     👤 Nombre           |             🎯 Rol
 Lucía Solís González     |   Coordinadora del proyecto | Gestora de requisitos y análisis
 
-Manuel Martín Tembleque García Serrano   |   Gestor de configuración y Tester
-
-Roberto Martinez Terriza    |   Soporte técnico y Tester
-
 Noelia Palomino Sánchez-Crespo   |   Gestora de requisitos y análisis
+
+Carlos Soto Paramio    |  Diseñador e implementador
 
 Mariam Tamayo Sánchez  |  Diseñadora e implementadora
 
-Carlos Soto Paramio    |  Diseñador e implementador
+Roberto Martinez Terriza    |   Soporte técnico y Tester
+
+Manuel Martín Tembleque García Serrano   |   Gestor de configuración y Tester
+
+
 
 
 ## Objetivo del proyecto
