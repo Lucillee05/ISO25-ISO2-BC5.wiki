@@ -67,7 +67,7 @@
 
 ***
 
-## Acta de Reunión 3 – Bloque 1
+## Acta de Reunión 3 - Bloque 1
 
 📆04/11/2025   
 🕛17:30 - 20:30   
@@ -95,7 +95,7 @@
 
 ***
 
-## Acta de Reunión 4 – Bloque 1
+## Acta de Reunión 4 - Bloque 1
 
 📆11/11/2025  
 🕛17:00 – 20:30  
