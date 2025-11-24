@@ -10,7 +10,7 @@
 * Noelia    
 * Manuel  
 * Mariam  
-* Manuel
+* Roberto
 
 **👩🏻‍⚖ Orden del Día:** 
 * Revisión del enunciado del proyecto “Gestión de Biblioteca Universitaria”.  
@@ -20,7 +20,7 @@
 * Acuerdos sobre herramientas de trabajo: GitHub, Visual Paradigm, y formato de documentación.  
 * Planificación de la siguiente reunión y tareas asignadas.
 
-**📝 Tareas realizadas durante la sesion:**  
+**📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
 * Crear el repositorio 2025-ISO2-BC1 (privado) y añadir a todos los miembros - Lucía - 15/10/2025  
 * Subir estructura inicial (carpetas docs, iterations, diagrams, src) - Mariam - 15/10/2025  
 * Definir tabla de iteraciones y calendario del Bloque 1 - Noelia - 17/10/2025  
@@ -40,7 +40,7 @@
 
 ***
 
-## Acta de reunion 2
+## Acta de reunion 2 - Bloque 1
 
 📆23/10/2025  
 🕛16:30 - 19:30.  
@@ -55,7 +55,7 @@
 * Creación del proyecto Kanban (primer proyecto en Github).  
 * Inicio de trabajo de proyecto en Excel.  
 
-**📝 Tareas realizadas durante la sesion**  
+**📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
 * Creacion de la wiki en Github - Lucia - en constante cambio.  
 * Analisis de requisitos funcionales del proyecto (Visual Paradigm, Excel) - Roberto y Carlos - 28/10/25.  
 * Creacion del proyecto Kanban - Noelia, Mariam y Lucia - 26/10/25.  
@@ -63,6 +63,71 @@
 
 **🔎 Observaciones y Supuestos:**  
 * Se ha observado y revisado los proyectos publicados en el campus virtual de años anteriores para gestionar el proyecto de una manera mas optima.  
+
+
+***
+
+## Acta de Reunión 3 – Bloque 1
+
+📆04/11/2025   
+🕛17:30 - 20:30   
+
+**🙋‍♂ Asistencia:**
+* Lucía 
+* Carlos   
+* Noelia      
+* Mariam  
+
+**👩🏻‍⚖ Orden del Día:**  
+* Desarrollo de los casos de uso mas criticos. 
+* Tablas de planificación de iteraciones (fase PUD y miembros del proyecto).  
+* Elaboración del calendario de trabajo.  
+
+**📝 Tareas realizadas durante la sesion:(Nº. Tarea - Responsable - Fecha límite)**  
+* Extracción de los requisitos funcionales, no funcionales y casos de uso: 1- Lucía Solís.  
+* Desarrollo de los casos de uso (10 casos de uso critico seleccionados): 2 - Lucía Solís y Noelia Sánchez.  
+* Tablas de planificacion de iteraciones (estimación de horas y costes): 3 - Carlos Soto, Mariam Tamayo y Noelia Sánchez.  
+* Elaboración del calendario de trabajo (según las horas estimadas anteriormente): 4 - Mariam Tamayo y Carlos Soto.  
+
+**🔎 Observaciones y Supuestos:**  
+* Los compañeros Roberto Martínez y Manuel Martín no han podido asistir a la reunión, por lo que se les ha asignado la gestion de calidad y la gestión de configuración respectivamente.
+
+
+***
+
+## Acta de Reunión 4 – Bloque 1
+
+📆11/11/2025  
+🕛17:00 – 20:30  
+
+**🙋‍♂ Asistencia:**
+Todos los miembros  
+
+**👩🏻‍⚖ Orden del Día:**  
+* Actualizacion del trabajo despues de la tutoria con el profesor. 
+* Correccion de diferentes aspectos respecto al trabajo realizado.
+* Realizacion del driagrama de casos de uso. 
+* Actualizacion del calendario del trabajo respecto a la planificacion del trabajo. 
+* Actualizacion de los grupos funcionales anteriores. 
+* Realizacion de nuevas isues. 
+* Creacion de supuestos de proyecto.
+*  Actualizacion del contenido de las tablas del excel. 
+* Correccion de las horas en la planificacion de trabajo.
+*  Utilizacion de la totalidad de los casos de uso respecto al trabajo. 
+* Correccion de errores relacionados con las iteraciones del trabajo.
+
+**📝 Tareas realizadas durante la sesion (Nº. Tarea - Responsable - Fecha límite):**
+* Correccion de las iteraciones del proyecto: 1 - Mariam Tamayo y Carlos Soto - 11/11/25.
+* Rellenar las tablas del proyecto y rellenar el calendario: 2 - Noelia Palomino y Lucía Solís - 11/11/25.
+* Creacion del driagrama de uso en la plataforma Visual Paradigm: 3 - Roberto Martínez - 11/11/25.
+* Creacion de isues: 4 - Roberto Martínez y Manuel Martin - 11/11/25.
+
+**🔎 Observaciones y Supuestos:**
+* La compañera Mariam Tamayo se fue de la reunión sobre la 19:30.
+* El compañero Manuel llegó a las 18:30.  
+  **Dudas**  
+* Investigar si se debería crear diferentes ramas en el git.
+
 
 
 
