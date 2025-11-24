@@ -5,14 +5,14 @@
 📆15/10/2025  
 🕛8:30 – 10:00  
 
-**🙋‍♂️ Asistencia**
+**🙋‍♂️ Asistencia:**
 * Carlos   
 * Noelia    
 * Manuel  
 * Mariam  
 * Manuel
 
-** 👩🏻‍⚖ Orden del Día:**  
+**👩🏻‍⚖ Orden del Día:** 
 * Revisión del enunciado del proyecto “Gestión de Biblioteca Universitaria”.  
 * Asignación inicial de roles y responsabilidades dentro del equipo.  
 * Definición de los primeros requisitos funcionales y posibles casos de uso.  
