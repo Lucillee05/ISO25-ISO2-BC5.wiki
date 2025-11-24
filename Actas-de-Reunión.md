@@ -31,7 +31,6 @@
 
 **🔎 Observaciones y Supuestos:**  
 * Aunque Lucía Solis no ha podido asistir, ha sido designada como coordinadora general del proyecto y será la encargada de la comunicación con el profesor, la subida de enlaces a Moodle y la gestión del repositorio.  
-* Mariam Tamayo asume la creación técnica inicial del repositorio y la organización de carpetas.  
 * Se acuerda que el grupo trabajará de forma iterativa e incremental, siguiendo el PUD con una duración de 1 semana por iteración (40h).  
 * El coste por iteración será de aproximadamente 1000–2000 € según complejidad.  
 * Se utilizarán las siguientes herramientas:  
@@ -43,8 +42,27 @@
 
 ## Acta de reunion 2
 
-23/10/2025  
-16:30 - 19:30.  
+📆23/10/2025  
+🕛16:30 - 19:30.  
+
+**🙋‍♂ Asistencia**  
+* Todos los miembros
+
+**👩🏻‍⚖ Orden del Día:**  
+* Instalación de Maven y Visual Paradigm.  
+* Creación de la wiki del proyecto en Github.  
+* Asignación de casos de uso y de requisitos funcionales del proyecto.  
+* Creación del proyecto Kanban (primer proyecto en Github).  
+* Inicio de trabajo de proyecto en Excel.  
+
+**📝 Tareas realizadas durante la sesion**  
+* Creacion de la wiki en Github - Lucia - en constante cambio.  
+* Analisis de requisitos funcionales del proyecto (Visual Paradigm, Excel) - Roberto y Carlos - 28/10/25.  
+* Creacion del proyecto Kanban - Noelia, Mariam y Lucia - 26/10/25.  
+* Creacion y revision de los ordenes del dia acontecidos - Manuel.  
+
+**🔎 Observaciones y Supuestos:**  
+* Se ha observado y revisado los proyectos publicados en el campus virtual de años anteriores para gestionar el proyecto de una manera mas optima.  
 
 
 
