@@ -43,7 +43,7 @@ En conjunto, el trabajo tiene como finalidad poner en práctica los conocimiento
 
 [Primera entrega](https://docs.google.com/document/d/1eDkTD5eBkEcUeZmzGameOZZz4cxnqbNmn0gnK-LqOq8/edit?usp=sharing)
 
-[Segunda entrega] (https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mariam_tamayo_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B1FDC66A3-202F-47A1-8BC1-774E53ED09A7%7D&file=Document%203.docx&wdLOR=cF39BDAC0-4BE0-4F13-B263-5AB58F2E2952&fromShare=true&action=default&mobileredirect=true)
+[Segunda entrega](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mariam_tamayo_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B1FDC66A3-202F-47A1-8BC1-774E53ED09A7%7D&file=Document%203.docx&wdLOR=cF39BDAC0-4BE0-4F13-B263-5AB58F2E2952&fromShare=true&action=default&mobileredirect=true)
 
 [Excel práctcas]( https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true)
 
