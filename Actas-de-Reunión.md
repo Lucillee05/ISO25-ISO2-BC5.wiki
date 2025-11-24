@@ -30,7 +30,7 @@
 * Revisar la documentación y comunicarse con el profesor para resolver dudas - Carlos - 22/10/2025  
 
 **🔎 Observaciones y Supuestos:**  
-* Aunque Lucía Solis no ha podido asistir, ha sido designada como coordinadora general del proyecto y será la encargada de la comunicación con el profesor, la subida de enlaces a Moodle y la gestión del repositorio.  
+* La compañera Lucía no ha podido asistir, ha sido designada como coordinadora y gestora general del proyecto y será la encargada de la comunicación con el profesor, la subida de enlaces a Moodle y la gestión del repositorio.  
 * Se acuerda que el grupo trabajará de forma iterativa e incremental, siguiendo el PUD con una duración de 1 semana por iteración (40h).  
 * El coste por iteración será de aproximadamente 1000–2000 € según complejidad.  
 * Se utilizarán las siguientes herramientas:  
