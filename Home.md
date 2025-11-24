@@ -7,33 +7,30 @@ Ingeniería del Software II
 UCLM – Escuela Superior de Informática - Grupo BC5
 
 
-Este directorio contiene todos los documentos oficiales y entregas teóricas del proyecto Gestión de Biblioteca Universitaria, realizado en la asignatura Ingeniería del Software II (Curso 2025/26)en la Escuela Superior de Informática (UCLM).
-
+Este directorio contiene todos los documentos oficiales y entregas teóricas del proyecto Gestión de Biblioteca Universitaria, realizado en la asignatura Ingeniería del Software II (Curso 2025/26)en la Escuela Superior de Informática (UCLM).  
 El objetivo de esta carpeta es centralizar toda la documentación relacionada con la planificación, reuniones, iteraciones y entregas teóricas del proyecto.
 
 ## 👥 Miembros del equipo
-    👤 Nombre           |             🎯 Rol
-Lucía Solís González     |   Coordinadora y gestora del proyecto | Gestora de requisitos y análisis
+    👤Nombre                        🎯Rol  
 
-Noelia Palomino Sánchez-Crespo   | Responsable de calidad | Gestora de requisitos y análisis
+    Lucía Solís González              Coordinadora y gestora del proyecto y Gestora de requisitos y análisis.   
 
-Carlos Soto Paramio    |  Diseñador e implementador
+    Noelia Palomino Sánchez-Crespo    Responsable de calidad y Gestora de requisitos y análisis.    
 
-Mariam Tamayo Sánchez  |  Diseñadora e implementadora
+    Carlos Soto Paramio               Diseñador e implementador.  
 
-Roberto Martinez Terriza    |   Soporte técnico y Tester
+    Mariam Tamayo Sánchez             Diseñadora e implementadora.  
 
-Manuel Martín Tembleque García Serrano   |   Gestor de configuración y Tester
+    Roberto Martinez Terriza          Soporte técnico y Tester.  
 
-
-
+    Manuel Martín Tembleque           Gestor de configuración y Tester.  
 
 ## Objetivo del proyecto
-El objetivo de este trabajo es simular el desarrollo completo de un proyecto de software aplicando el Proceso Unificado de Desarrollo (PUD), mediante la creación de un sistema integral de gestión bibliotecaria para la Biblioteca de la Universidad de Castilla-La Mancha.
+* El objetivo de este trabajo es simular el desarrollo completo de un proyecto de software aplicando el Proceso Unificado de Desarrollo (PUD), mediante la creación de un sistema integral de gestión bibliotecaria para la Biblioteca de la Universidad de Castilla-La Mancha.
 
-El proyecto busca que el equipo de desarrollo planifique, diseñe, implemente, pruebe y mantenga el sistema siguiendo una metodología iterativa e incremental, gestionando de forma profesional los aspectos de configuración, control de versiones, calidad y documentación.
+* El proyecto busca que el equipo de desarrollo planifique, diseñe, implemente, pruebe y mantenga el sistema siguiendo una metodología iterativa e incremental, gestionando de forma profesional los aspectos de configuración, control de versiones, calidad y documentación.
 
-En conjunto, el trabajo tiene como finalidad poner en práctica los conocimientos teóricos de Ingeniería del Software II, fomentando la colaboración, la trazabilidad del desarrollo y la aplicación de buenas prácticas en el ciclo de vida del software.
+* En conjunto, el trabajo tiene como finalidad poner en práctica los conocimientos teóricos de Ingeniería del Software II, fomentando la colaboración, la trazabilidad del desarrollo y la aplicación de buenas prácticas en el ciclo de vida del software.
 
 ## Contenido
 
@@ -56,13 +53,13 @@ En conjunto, el trabajo tiene como finalidad poner en práctica los conocimiento
 En este bloque se planifica el desarrollo del proyecto aplicando la metodología PUD (Proceso Unificado de Desarrollo).
 Aquí se incluyen todos los documentos: planificación, actas, iteraciones y autoevaluación.
 
-| Documento | Descripción | Archivo / Enlace |
+**Documento | Descripción | Archivo / Enlace |**
 
-| Planificación PUD (Bloque 1) | Documento principal del bloque. Incluye fases del PUD, requisitos, esfuerzo y calendario.|[Planificacion_PUD.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Planificacion_PUD.pdf) |
+_Planificación PUD (Bloque 1)_ | Documento principal del bloque. Incluye fases del PUD, requisitos, esfuerzo y calendario. | [Planificacion_PUD.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Planificacion_PUD.pdf) 
 
-| Actas de reuniones | Registro de reuniones del grupo y acuerdos alcanzados. | [Carpeta de actas](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/actas) |
+_Actas de reuniones_ | Registro de reuniones del grupo y acuerdos alcanzados. | [Carpeta de actas](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/actas) 
 
-| Iteraciones | Planificación detallada por iteraciones del PUD (disciplinas RADIP). | [iterations/README.md](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/iterations/README.md) |
+_Iteraciones_ | Planificación detallada por iteraciones del PUD (disciplinas RADIP). | [iterations/README.md](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/iterations/README.md) 
 
-| Autoevaluación y experiencia | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) |
+_Autoevaluación y experiencia_ | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) 
 
