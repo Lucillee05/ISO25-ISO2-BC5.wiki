@@ -13,7 +13,7 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 ## 👥 Miembros del equipo
     👤Nombre                        🎯Rol  
 
-    Lucía Solís González              Coordinadora y gestora del proyecto y Gestora de requisitos y análisis.   
+    Lucía Solís González              Coordinadora, gestora del proyecto y Gestora de requisitos y análisis.   
 
     Noelia Palomino Sánchez-Crespo    Responsable de calidad y Gestora de requisitos y análisis.    
 
