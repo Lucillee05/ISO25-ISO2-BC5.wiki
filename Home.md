@@ -43,6 +43,8 @@ En conjunto, el trabajo tiene como finalidad poner en práctica los conocimiento
 
 [Primera entrega](https://docs.google.com/document/d/1eDkTD5eBkEcUeZmzGameOZZz4cxnqbNmn0gnK-LqOq8/edit?usp=sharing)
 
+[Segunda entrega] (https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mariam_tamayo_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B1FDC66A3-202F-47A1-8BC1-774E53ED09A7%7D&file=Document%203.docx&wdLOR=cF39BDAC0-4BE0-4F13-B263-5AB58F2E2952&fromShare=true&action=default&mobileredirect=true)
+
 [Excel práctcas]( https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true)
 
 [Excel teoría ](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/D1-E02p3/_layouts/15/Doc.aspx?sourcedoc=%7BE7103791-BD94-405A-A6E4-AD7A989C44C3%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1%20-%20ZonaPruebas.xlsx&action=default&mobileredirect=true )
@@ -63,3 +65,4 @@ Aquí se incluyen todos los documentos: planificación, actas, iteraciones y aut
 | Iteraciones | Planificación detallada por iteraciones del PUD (disciplinas RADIP). | [iterations/README.md](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/iterations/README.md) |
 
 | Autoevaluación y experiencia | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) |
+
