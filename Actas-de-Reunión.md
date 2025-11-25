@@ -1,5 +1,7 @@
 ## 📋 ÍNDICE DE ACTAS
 
+***
+
 ## Acta de Reunión 1 - Bloque 1 
 
 📆15/10/2025  
