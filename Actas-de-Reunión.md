@@ -150,7 +150,7 @@ Todos los miembros
 * Código problema 1: 2 - Lucía y Carlos - 29/11/25.
 * Código problema 2: 3 - Mariam y Manuel - 29/11/25.
 * Código problema 3: 4 - Noelia y Roberto - 29/11/25.
- 
+* Correcta instalación de Maven: 5 - 
 
 **🔎 Observaciones y Supuestos:**  
 * El compañero Manuel ha llegado a las 17:05.
