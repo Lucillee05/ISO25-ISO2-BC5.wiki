@@ -140,12 +140,16 @@ Todos los miembros
 
 **👩🏻‍⚖ Orden del Día:**  
 *  Se ha decidido que las parejas para la segunda parte del trabajo serán las siguientes:
-1.  Lucía y Carlos.  
-2.  Mariam y Manuel.  
-3.  Noelia y Roberto.   
-
+1.  Lucía y Carlos, problema 1.  
+2.  Mariam y Manuel, problema 2.  
+3.  Noelia y Roberto, problema 3.    
+* Se ha establecido como fecha máxima para tener los distintos métodos el sábado 29 a las 23:59. 
 
 **📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
+* Repartición de los problemas y las parejas: 1 - Todos.  
+* Código problema 1: 2 - Lucía y Carlos - 29/11/25.
+* Código problema 2: 3 - Mariam y Manuel - 29/11/25.
+* Código problema 3: 4 - Noelia y Roberto - 29/11/25.
  
 
 **🔎 Observaciones y Supuestos:**  
