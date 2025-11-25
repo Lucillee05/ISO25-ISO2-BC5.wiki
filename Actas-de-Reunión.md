@@ -139,11 +139,14 @@ Todos los miembros
 * Todos los miembros
 
 **👩🏻‍⚖ Orden del Día:**  
-  
+*  Se ha decidido que las parejas para la segunda parte del trabajo serán las siguientes:
+1.  Lucía y Carlos.  
+2.  Mariam y Roberto.  
+3.  Noelia y Manuel.   
+
 
 **📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
  
 
 **🔎 Observaciones y Supuestos:**  
-
 
