@@ -153,4 +153,5 @@ Todos los miembros
  
 
 **🔎 Observaciones y Supuestos:**  
-
+* El compañero Manuel ha llegado a las 17:05.
+* Para la correcta elaboración de las tareas, todas las parejas dependen del resto de parejas, por que será crucial la puntualidad y serán penalizados ecómicamente los retrasos. 
