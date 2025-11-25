@@ -128,6 +128,20 @@ Todos los miembros
   **Dudas**  
 * Investigar si se debería crear diferentes ramas en el git.
 
+## Acta de reunion 5 - Bloque 2
 
+📆25/11/2025  
+🕛16:30 - 19:00.  
+
+**🙋‍♂ Asistencia**  
+* Todos los miembros
+
+**👩🏻‍⚖ Orden del Día:**  
+  
+
+**📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
+ 
+
+**🔎 Observaciones y Supuestos:**  
 
 
