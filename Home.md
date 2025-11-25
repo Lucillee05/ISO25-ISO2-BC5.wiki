@@ -63,3 +63,8 @@ _Iteraciones_ | Planificación detallada por iteraciones del PUD (disciplinas RA
 
 _Autoevaluación y experiencia_ | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) 
 
+## 🧪 Parte Testing
+Aquí se enlazan los tres repositorios de Testing de las parejas.
+### Problema 3 — Paso 1 (Pareja 3)
+https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3
+
