@@ -181,5 +181,4 @@ Todos los miembros
 
 **🔎 Observaciones y Supuestos:**  
 * A pesar de que se notificó la reunión unida a la clase teórica, los compañeros Manuel y Roberto no han asistido. 
-* El compañero Manuel ha llegado a las 10:40. 
 * El compañero Roberto se encuentra enfermo.
