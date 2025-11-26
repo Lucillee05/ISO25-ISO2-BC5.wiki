@@ -162,7 +162,7 @@ Todos los miembros
 ## Acta de Reunion 5 - Bloque 2
 
 📆26/11/2025  
-🕛9:15 - .  
+🕛9:00 - .  
 
 **🙋‍♂ Asistencia**  
 * Lucía
@@ -174,7 +174,6 @@ Todos los miembros
 * Se ha terminado de asentar las plataformas necesarias para comenzar con el desarrollo.
 * Las parejas o miembros de parejas presentas han comenzado con la implementación de los métodos solicitados. 
 
-
 **📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
 * Comienzo código problema 1: 2 - Lucía y Carlos - 29/11/25.
 * Comienzo código problema 2: 3 - Mariam - 29/11/25.
@@ -182,3 +181,5 @@ Todos los miembros
 
 **🔎 Observaciones y Supuestos:**  
 * A pesar de que se notificó la reunión unida a la clase teórica, los compañeros Manuel y Roberto no han asistido. 
+* El compañero Manuel ha llegado a las 10:40. 
+* El compañero Roberto se encuentra enfermo.
