@@ -133,7 +133,7 @@ Todos los miembros
 ## Acta de Reunion 5 - Bloque 2
 
 📆25/11/2025  
-🕛16:30 - 19:00.  
+🕛16:30 - 19:40.  
 
 **🙋‍♂ Asistencia**  
 * Todos los miembros
@@ -150,8 +150,31 @@ Todos los miembros
 * Código problema 1: 2 - Lucía y Carlos - 29/11/25.
 * Código problema 2: 3 - Mariam y Manuel - 29/11/25.
 * Código problema 3: 4 - Noelia y Roberto - 29/11/25.
-* Correcta instalación de Maven: 5 - 
+* Correcta instalación de Maven: 5 - Ayuda especial de Carlos al resto del equipo.
+
 
 **🔎 Observaciones y Supuestos:**  
 * El compañero Manuel ha llegado a las 17:05.
 * Para la correcta elaboración de las tareas, todas las parejas dependen del resto de parejas, por que será crucial la puntualidad y serán penalizados ecómicamente los retrasos. 
+* La compañera Lucía se fue a las 19:00.
+* Se ha establecido que las parejas harán reuniones para sus códigos independiente del resto del equipo, para agilizar el proyecto. 
+
+## Acta de Reunion 5 - Bloque 2
+
+📆26/11/2025  
+🕛8:30 - .  
+
+**🙋‍♂ Asistencia**  
+* Lucía
+* Carlos
+* Noelia
+* Mariam
+
+**👩🏻‍⚖ Orden del Día:**  
+
+
+**📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
+
+
+**🔎 Observaciones y Supuestos:**  
+* A pesar de que se notificó la reunión unida a la clase teórica, los compañeros Manuel y Roberto no han asistido a la reunión. 
