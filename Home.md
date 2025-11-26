@@ -65,7 +65,10 @@ _Autoevaluación y experiencia_ | Reflexión individual de cada miembro al final
 
 ## 🧪 Parte Testing
 Aquí se enlazan los tres repositorios de Testing de las parejas.
+### Problema 1 — Paso 1 (Pareja 1)
+https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P1    
+### Problema 2 — Paso 1 (Pareja 2)
+https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2  
+
 ### Problema 3 — Paso 1 (Pareja 3)
 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3  
-https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P1  
-https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2
