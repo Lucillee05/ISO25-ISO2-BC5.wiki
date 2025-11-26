@@ -162,7 +162,7 @@ Todos los miembros
 ## Acta de Reunion 5 - Bloque 2
 
 📆26/11/2025  
-🕛9:00 - .  
+🕛9:00 - 13:00.  
 
 **🙋‍♂ Asistencia**  
 * Lucía
@@ -173,12 +173,16 @@ Todos los miembros
 **👩🏻‍⚖ Orden del Día:**  
 * Se ha terminado de asentar las plataformas necesarias para comenzar con el desarrollo.
 * Las parejas o miembros de parejas presentas han comenzado con la implementación de los métodos solicitados. 
+* Al finalizarse los códigos de los problemas, se ha dado paso a los siguientes requisitos.
 
 **📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
-* Comienzo código problema 1: 2 - Lucía y Carlos - 29/11/25.
-* Comienzo código problema 2: 3 - Mariam - 29/11/25.
-* Comienzo código problema 3: 4 - Noelia - 29/11/25.
+* Finalización de los programas 1: Lucía, Carlos, Noelia y Mariam. 
+* Comienzo del problema 3: 2 - Lucía y Carlos - 29/11/25.
+* Comienzo código problema 1: 3 - Mariam - 29/11/25.
+* Comienzo código problema 2: 4 - Noelia - 29/11/25.
 
 **🔎 Observaciones y Supuestos:**  
 * A pesar de que se notificó la reunión unida a la clase teórica, los compañeros Manuel y Roberto no han asistido. 
 * El compañero Roberto se encuentra enfermo.
+* Se han tomado dos descansos de 10 minutos cada uno y se ha llevado un ritmo de trabajo tranquilo pero constante. 
+
