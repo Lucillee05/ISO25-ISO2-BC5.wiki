@@ -162,7 +162,7 @@ Todos los miembros
 ## Acta de Reunion 5 - Bloque 2
 
 📆26/11/2025  
-🕛8:30 - .  
+🕛9:15 - .  
 
 **🙋‍♂ Asistencia**  
 * Lucía
