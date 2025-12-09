@@ -186,3 +186,17 @@ Todos los miembros
 * El compañero Roberto se encuentra enfermo.
 * Se han tomado dos descansos de 10 minutos cada uno y se ha llevado un ritmo de trabajo tranquilo pero constante. 
 
+## Acta de Reunion 6 - Bloque 2
+
+📆09/12/2025  
+🕛17:00 - 19:30.  
+
+**🙋‍♂ Asistencia**  
+Todos los miembros
+
+**👩🏻‍⚖ Orden del Día:**  
+
+**📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
+
+
+**🔎 Observaciones y Supuestos:**  
