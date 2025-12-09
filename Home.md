@@ -36,11 +36,13 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 
 [Primera entrega - Teoría](https://docs.google.com/document/d/1eDkTD5eBkEcUeZmzGameOZZz4cxnqbNmn0gnK-LqOq8/edit?usp=sharing)  
 
-[Primera entrega - Práctica](https://docs.google.com/document/d/1eDkTD5eBkEcUeZmzGameOZZz4cxnqbNmn0gnK-LqOq8/edit?usp=sharing)  
+[Excel teoría](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/D1-E02p3/_layouts/15/Doc.aspx?sourcedoc=%7BE7103791-BD94-405A-A6E4-AD7A989C44C3%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1%20-%20ZonaPruebas.xlsx&action=default&mobileredirect=true )
+
+[Práctica Gestión de Calidad]  
+
+[Práctica Gestión de Configuración]  
 
 [Excel prácticas]( https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true)
-
-[Excel teoría ](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/D1-E02p3/_layouts/15/Doc.aspx?sourcedoc=%7BE7103791-BD94-405A-A6E4-AD7A989C44C3%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1%20-%20ZonaPruebas.xlsx&action=default&mobileredirect=true )
 
 [Segunda entrega - Teoría](https://docs.google.com/document/d/1S1xpXloilZVdNAGR3vZBykb4rnf8KbkklsILm72q_Sw/edit?usp=sharing)  
 
