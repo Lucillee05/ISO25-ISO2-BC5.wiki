@@ -59,7 +59,7 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 
 [Gestión de Configuración - Práctica](https://docs.google.com/document/d/1wkta_eQPbMRVWnDEILOa-LB7V10DeEfBJ4A7PNbTbxU/edit?usp=sharing)  
 
-[Excel - Prácticas]( https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true)
+[Excel - Práctica]( https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true)
 
 
 
