@@ -49,7 +49,16 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 
 ## 🔗Enlaces A Documentos
 
-[Primera entrega - Teoría](https://docs.google.com/document/d/1eDkTD5eBkEcUeZmzGameOZZz4cxnqbNmn0gnK-LqOq8/edit?usp=sharing)  
+|  📂 Documento                       | 🔗 Enlace                                                                 |
+|--------------------------------------|-------------------------------------------------------------------------|
+| Primera entrega - Teoría                 | [Enlace](https://docs.google.com/document/d/1eDkTD5eBkEcUeZmzGameOZZz4cxnqbNmn0gnK-LqOq8/edit?usp=sharing)  |
+| Segunda entrega - Teoría       | Responsable de calidad y Gestora de requisitos y análisis.             |
+| Excel - Teoría                  | Diseñador e implementador.                                             |
+| Mariam Tamayo Sánchez                | Diseñadora e implementadora.                                           |
+| Roberto Martínez Terriza             | Soporte técnico y Tester.                                              |
+| Manuel Martín Tembleque              | Gestor de configuración y Tester.                                      |
+
+[Enlace](https://docs.google.com/document/d/1eDkTD5eBkEcUeZmzGameOZZz4cxnqbNmn0gnK-LqOq8/edit?usp=sharing)  
 
 [Segunda entrega - Teoría](https://docs.google.com/document/d/1S1xpXloilZVdNAGR3vZBykb4rnf8KbkklsILm72q_Sw/edit?usp=sharing)  
 
