@@ -189,7 +189,7 @@ Todos los miembros
 ## Acta de Reunion 6 - Bloque 2
 
 📆09/12/2025  
-🕛17:00 - 19:30.  
+🕛17:00 - 20:00.  
 
 **🙋‍♂ Asistencia**  
 Todos los miembros
@@ -197,13 +197,14 @@ Todos los miembros
 **👩🏻‍⚖ Orden del Día:**  
 * Desarrollo de la parte de testing. 
 * Solucinar problemas con los repositoeioa y códigos (inacabado).
-
+* Actualizar y mejorar la wiki.
 
 **📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
 * Área de testing 1: Mariam, Carlos y Noelia. 
 * Perfeccionamiento y finalización de la gestión de calidad 2: Lucía. 
 * Perfeccionamiento y finalización de la gestión de configuración 3: Manuel. 
 * Movimiento de documentos y perfeccionamiento de los repositorios de código 4: Noelia. 
+* Creación de tablas y perfeccionamiento de la wiki actua
 
 **🔎 Observaciones y Supuestos:**  
 * Hemos encontrado bastantes problemas con los códigos y el testing.
