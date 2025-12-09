@@ -28,7 +28,24 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 
 * En conjunto, el trabajo tiene como finalidad poner en práctica los conocimientos teóricos de Ingeniería del Software II, fomentando la colaboración, la trazabilidad del desarrollo y la aplicación de buenas prácticas en el ciclo de vida del software.
 
-## 📂Contenido
+## 📂Contenido 
+
+1. **Introducción**  
+   - Objetivos  
+   - Alcance  
+   - Contexto general  
+
+2. **Metodología**  
+   - Fases del proyecto  
+   - Enfoques aplicados  
+   - Herramientas utilizadas  
+
+3. **Resultados y Conclusiones**  
+   - Resultados clave  
+   - Conclusiones finales  
+   - Impacto del proyecto  
+
+
 
 ## 🔗Enlaces A Documentos
 
