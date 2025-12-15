@@ -36,7 +36,7 @@ Aquí se incluyen todos los documentos: planificación, actas, iteraciones y aut
 
 **Documento | Descripción | Archivo / Enlace |**
 
-_Planificación PUD (Bloque 1)_ | Documento principal del bloque. Incluye fases del PUD, requisitos, esfuerzo y calendario. | [Planificacion_PUD.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Planificacion_PUD.pdf) 
+_Planificación PUD | Documento principal del bloque. Incluye fases del PUD, requisitos, esfuerzo y calendario. | [Planificacion](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true) 
 
 _Actas de reuniones_ | Registro de reuniones del grupo y acuerdos alcanzados. | [Carpeta de actas](https://github.com/Lucillee05/ISO25-ISO2-BC5/wiki/Actas-de-Reuni%C3%B3n) 
 
