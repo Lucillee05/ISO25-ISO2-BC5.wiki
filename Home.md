@@ -21,9 +21,8 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 | Manuel Martín Tembleque              | Gestor de configuración y Tester.                                      |
 
 
-## ✏️Objetivo delste trabajo es simular el desarrollo completo de un proyecto de software aplicando el Proceso Unificado de Desarrollo (PUD), mediante la creación de un sistema integral de gestión bibliotecaria para la Biblioteca de la Universidad de Castilla-La Mancha.
+## ✏️Objetivo del proyecto
 
-* El proyecto busca qu proyecto
 * El objetivo de este trabajo es simular el desarrollo completo de un proyecto de software aplicando el Proceso Unificado de Desarrollo (PUD), mediante la creación de un sistema integral de gestión bibliotecaria para la Biblioteca de la Universidad de Castilla-La Mancha.
 
 * El proyecto busca que el equipo de desarrollo planifique, diseñe, implemente, pruebe y mantenga el sistema siguiendo una metodología iterativa e incremental, gestionando de forma profesional los aspectos de configuración, control de versiones, calidad y documentación.
