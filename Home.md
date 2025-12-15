@@ -84,10 +84,10 @@ La planificación de tareas será:
 | **Problema 3** | Ejercicio teórico      | Prácticas de laboratorio | Implementar programa   |
 
 Aquí se enlazan los tres repositorios de Testing de las parejas.
-### Problema 1 — Paso 1 (Pareja 1)
+### Problema 1 — Paso 1 (Pareja : Lucia y Carlos)
 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P1    
-### Problema 2 — Paso 1 (Pareja 2)
+### Problema 2 — Paso 1 (Pareja 2: Mariam y Manuel )
 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2  
 
-### Problema 3 — Paso 1 (Pareja 3)
+### Problema 3 — Paso 1 (Pareja 3: Noelia y Roberto)
 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3  
