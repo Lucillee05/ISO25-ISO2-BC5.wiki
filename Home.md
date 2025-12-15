@@ -36,13 +36,13 @@ Aquí se incluyen todos los documentos: planificación, actas, iteraciones y aut
 
 **Documento | Descripción | Archivo / Enlace |**
 
-_Planificación PUD | Documento principal del bloque. Incluye fases del PUD, requisitos, esfuerzo y calendario. | [Planificacion](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true) 
+Planificación PUD | Documento principal del bloque. Incluye fases del PUD, requisitos, esfuerzo y calendario. | [Planificacion](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true) 
 
-_Actas de reuniones_ | Registro de reuniones del grupo y acuerdos alcanzados. | [Carpeta de actas](https://github.com/Lucillee05/ISO25-ISO2-BC5/wiki/Actas-de-Reuni%C3%B3n) 
+Actas de reuniones_ | Registro de reuniones del grupo y acuerdos alcanzados. | [Carpeta de actas](https://github.com/Lucillee05/ISO25-ISO2-BC5/wiki/Actas-de-Reuni%C3%B3n) 
 
-_Iteraciones_ | Planificación detallada por iteraciones del PUD (disciplinas RADIP). | [Iteraciones](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true) 
+Iteraciones_ | Planificación detallada por iteraciones del PUD (disciplinas RADIP). | [Iteraciones](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true) 
 
-_Autoevaluación y experiencia_ | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) 
+Autoevaluación y experiencia_ | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) 
 
 
 ## 🔗Enlaces A Documentos
