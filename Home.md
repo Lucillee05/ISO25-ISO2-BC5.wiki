@@ -52,7 +52,7 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 
 |  📂 Documento                       | 🔗 Enlace                                                                 |
 |--------------------------------------|-------------------------------------------------------------------------|
-| Primera entrega - Teoría                 | [Enlace](https://docs.google.com/document/d/1eDkTD5eBkEcUeZmzGameOZZz4cxnqbNmn0gnK-LqOq8/edit?usp=sharing) |
+| Primera entrega - Teoría                 | [Enlace](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/lucia_solis1_alu_uclm_es/IQDkbCaLcH3cRImFnkW3FMq6AT2_Npm3yrXi5Uy86U_ajVE?e=77R4Q9) |
 | Segunda entrega - Teoría       | [Enlace](https://docs.google.com/document/d/1S1xpXloilZVdNAGR3vZBykb4rnf8KbkklsILm72q_Sw/edit?usp=sharing)         |
 | Excel - Teoría                  | [Enlace](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/D1-E02p3/_layouts/15/Doc.aspx?sourcedoc=%7BE7103791-BD94-405A-A6E4-AD7A989C44C3%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1%20-%20ZonaPruebas.xlsx&action=default&mobileredirect=true )                                          |
 | Gestión Calidad - Práctica               | [Enlace](https://docs.google.com/document/d/1gzMpNf_eEP0-gSL_VQEOrXA1p6E-sKvurARllX-0LYo/edit?usp=sharing)                                           |
