@@ -29,6 +29,20 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 
 * En conjunto, el trabajo tiene como finalidad poner en práctica los conocimientos teóricos de Ingeniería del Software II, fomentando la colaboración, la trazabilidad del desarrollo y la aplicación de buenas prácticas en el ciclo de vida del software.
 
+## 📌Proyecto ISO II – Gestión de Biblioteca Universitaria
+
+En este bloque se planifica el desarrollo del proyecto aplicando la metodología PUD (Proceso Unificado de Desarrollo).
+Aquí se incluyen todos los documentos: planificación, actas, iteraciones y autoevaluación.
+
+**Documento | Descripción | Archivo / Enlace |**
+
+_Planificación PUD (Bloque 1)_ | Documento principal del bloque. Incluye fases del PUD, requisitos, esfuerzo y calendario. | [Planificacion_PUD.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Planificacion_PUD.pdf) 
+
+_Actas de reuniones_ | Registro de reuniones del grupo y acuerdos alcanzados. | [Carpeta de actas](https://github.com/Lucillee05/ISO25-ISO2-BC5/wiki/Actas-de-Reuni%C3%B3n) 
+
+_Iteraciones_ | Planificación detallada por iteraciones del PUD (disciplinas RADIP). | [Iteraciones](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/lucia_solis1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B24BA21EB-D8FA-4930-A4C7-E42E6B20B1DB%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1%20-%20ZonaPruebas.xlsx&action=default&mobileredirect=true) 
+
+_Autoevaluación y experiencia_ | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) 
 
 
 ## 🔗Enlaces A Documentos
@@ -43,20 +57,6 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 | Excel - Práctica             | [Enlace]( https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true)                                      |
 | Diagrama de Casos de Uso/ Requisitos             | [Enlace]( https://pruebasaluuclm-my.sharepoint.com/:u:/r/personal/lucia_solis1_alu_uclm_es/Documents/Diagrama_de_casos_de_uso_TrabajoISOII%5BFinal%5D%5B1%5D.vpp?csf=1&web=1&e=LJb3iQ)                                      |
 
-## 📌Proyecto ISO II – Gestión de Biblioteca Universitaria
-
-En este bloque se planifica el desarrollo del proyecto aplicando la metodología PUD (Proceso Unificado de Desarrollo).
-Aquí se incluyen todos los documentos: planificación, actas, iteraciones y autoevaluación.
-
-**Documento | Descripción | Archivo / Enlace |**
-
-_Planificación PUD (Bloque 1)_ | Documento principal del bloque. Incluye fases del PUD, requisitos, esfuerzo y calendario. | [Planificacion_PUD.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Planificacion_PUD.pdf) 
-
-_Actas de reuniones_ | Registro de reuniones del grupo y acuerdos alcanzados. | [Carpeta de actas](https://github.com/Lucillee05/ISO25-ISO2-BC5/wiki/Actas-de-Reuni%C3%B3n) 
-
-_Iteraciones_ | Planificación detallada por iteraciones del PUD (disciplinas RADIP). | [iterations/README.md](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/iterations/README.md) 
-
-_Autoevaluación y experiencia_ | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) 
 
 ## 🧪 Parte Testing
 La planificación de tareas será:  
