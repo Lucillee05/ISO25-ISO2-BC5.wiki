@@ -58,6 +58,7 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 | Gestión Calidad - Práctica               | [Enlace](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/lucia_solis1_alu_uclm_es/Documents/Tablas%20Trabajo%20ISO%20II.%20Parte%201.1%20-%20ZonaPruebas.xlsx?d=w24ba21ebd8fa4930a4c7e42e6b20b1db&csf=1&web=1&e=JQHkYs)  |
 | Gestión de Configuración - Práctica             | [Enlace](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/lucia_solis1_alu_uclm_es/IQAJBJd8lBl4SIsGbCae0HmEASTP-rTr4bJlHb4-nYxDogo?e=0F7f8m)                                             |
 | Excel - Práctica             | [Enlace]( https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true)                                      |
+| Diagrama de Casos de Uso/ Requisitos             | [Enlace]( https://pruebasaluuclm-my.sharepoint.com/:u:/r/personal/lucia_solis1_alu_uclm_es/Documents/Diagrama_de_casos_de_uso_TrabajoISOII%5BFinal%5D%5B1%5D.vpp?csf=1&web=1&e=LJb3iQ)                                      |
 
 ## 📌Proyecto ISO II – Gestión de Biblioteca Universitaria
 
