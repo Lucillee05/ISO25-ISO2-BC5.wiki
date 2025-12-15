@@ -54,11 +54,9 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 |--------------------------------------|-------------------------------------------------------------------------|
 | Primera entrega - Teoría                 | [Enlace](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/lucia_solis1_alu_uclm_es/IQDkbCaLcH3cRImFnkW3FMq6AT2_Npm3yrXi5Uy86U_ajVE?e=77R4Q9) |
 | Segunda entrega - Teoría       | [Enlace](https://docs.google.com/document/d/1S1xpXloilZVdNAGR3vZBykb4rnf8KbkklsILm72q_Sw/edit?usp=sharing)         |
-| Excel - Teoría                  | [Enlace](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/lucia_solis1_alu_uclm_es/Documents/Tablas%20Trabajo%20ISO%20II.%20Parte%201.1%20-%20ZonaPruebas.xlsx?d=w24ba21ebd8fa4930a4c7e42e6b20b1db&csf=1&web=1&e=JQHkYs )  
-                                        |
-| Gestión Calidad - Práctica               | [Enlace](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/lucia_solis1_alu_uclm_es/Documents/Tablas%20Trabajo%20ISO%20II.%20Parte%201.1%20-%20ZonaPruebas.xlsx?d=w24ba21ebd8fa4930a4c7e42e6b20b1db&csf=1&web=1&e=JQHkYs)  
-                                         |
-| Gestión de Configuración - Práctica             | [Enlace](https://docs.google.com/document/d/1wkta_eQPbMRVWnDEILOa-LB7V10DeEfBJ4A7PNbTbxU/edit?usp=sharing)                                             |
+| Excel - Teoría                  | [Enlace](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/lucia_solis1_alu_uclm_es/Documents/Tablas%20Trabajo%20ISO%20II.%20Parte%201.1%20-%20ZonaPruebas.xlsx?d=w24ba21ebd8fa4930a4c7e42e6b20b1db&csf=1&web=1&e=JQHkYs )  |
+| Gestión Calidad - Práctica               | [Enlace](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/lucia_solis1_alu_uclm_es/Documents/Tablas%20Trabajo%20ISO%20II.%20Parte%201.1%20-%20ZonaPruebas.xlsx?d=w24ba21ebd8fa4930a4c7e42e6b20b1db&csf=1&web=1&e=JQHkYs)  |
+| Gestión de Configuración - Práctica             | [Enlace](https://pruebasaluuclm-my.sharepoint.com/:b:/r/personal/lucia_solis1_alu_uclm_es/Documents/Gesti%C3%B3n%20de%20calidad.pdf?csf=1&web=1&e=oux7zG)                                             |
 | Excel - Práctica             | [Enlace]( https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true)                                      |
 
 ## 📌Proyecto ISO II – Gestión de Biblioteca Universitaria
