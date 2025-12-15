@@ -21,7 +21,9 @@ El objetivo de esta carpeta es centralizar toda la documentación relacionada co
 | Manuel Martín Tembleque              | Gestor de configuración y Tester.                                      |
 
 
-## ✏️Objetivo del proyecto
+## ✏️Objetivo delste trabajo es simular el desarrollo completo de un proyecto de software aplicando el Proceso Unificado de Desarrollo (PUD), mediante la creación de un sistema integral de gestión bibliotecaria para la Biblioteca de la Universidad de Castilla-La Mancha.
+
+* El proyecto busca qu proyecto
 * El objetivo de este trabajo es simular el desarrollo completo de un proyecto de software aplicando el Proceso Unificado de Desarrollo (PUD), mediante la creación de un sistema integral de gestión bibliotecaria para la Biblioteca de la Universidad de Castilla-La Mancha.
 
 * El proyecto busca que el equipo de desarrollo planifique, diseñe, implemente, pruebe y mantenga el sistema siguiendo una metodología iterativa e incremental, gestionando de forma profesional los aspectos de configuración, control de versiones, calidad y documentación.
@@ -74,6 +76,14 @@ _Iteraciones_ | Planificación detallada por iteraciones del PUD (disciplinas RA
 _Autoevaluación y experiencia_ | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) 
 
 ## 🧪 Parte Testing
+La planificación de tareas será:  
+
+| 📌 Problema | 👥 Pareja 1: Lucia y Carlos            | 👥 Pareja 2: Mariam y Manuel            | 👥 Pareja 3: Noelia y Roberto            |
+|-------------|------------------------|------------------------|------------------------|
+| **Problema 1** | Implementar programa   | Ejercicio teórico      | Prácticas de laboratorio |
+| **Problema 2** | Prácticas de laboratorio | Implementar programa   | Ejercicio teórico      |
+| **Problema 3** | Ejercicio teórico      | Prácticas de laboratorio | Implementar programa   |
+
 Aquí se enlazan los tres repositorios de Testing de las parejas.
 ### Problema 1 — Paso 1 (Pareja 1)
 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P1    
