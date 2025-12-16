@@ -4,6 +4,8 @@ Para garantizar esta trazabilidad, el proyecto se ha estructurado siguiendo un e
 
 # Control de versiones.  
 
+La información detallada de esta relación puede consultarse en el apartado específico de Gestión de la Configuración de la wiki, en el apartado final de gestión de versiones, donde se documenta iteración a iteración la correspondencia entre versiones, diagramas, implementación y pruebas.
+
 ## Relación Iteración – Versión.  
 
 Cada iteración (It1, It2, …) genera versiones específicas del sistema, identificadas mediante un esquema de versionado coherente. Estas versiones quedan reflejadas en el apartado Control de versiones, donde se puede observar:
