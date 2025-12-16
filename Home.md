@@ -102,7 +102,7 @@ Reflexión del grupo sobre el desarrollo de la práctica y el proceso de testing
 
 ## ✨ ¡Gracias por visitarnos! ✨
 
-![Gracias por visitarnos](https://th.bing.com/th/id/OIP.zgnp5-zuzY8r_kKOXaKI_wHaEY?o=7&cb=ucfimg2&rm=3&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3)
+![Gracias por visitarnos](https://media1.tenor.com/images/24ff97cbf3a850bb0a88a4331e3f61cf/tenor.gif?itemid=18663809)
 
 Esperamos que la documentación presentada en esta wiki haya sido clara y útil para comprender el trabajo realizado en el proyecto **ISO25-ISO2-BC5**.
 
