@@ -96,10 +96,6 @@ Reflexión del grupo sobre el desarrollo de la práctica y el proceso de testing
 👉 [[Autocríticas]]
 
 
----
-
----
-
 ## ✨ ¡Gracias por visitarnos! ✨
 
 ![Gracias por visitarnos](https://i.gifer.com/A0fZ.gif)
