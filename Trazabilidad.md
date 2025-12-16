@@ -66,18 +66,3 @@ En las primeras fases del proyecto no se estructuraron correctamente las ramas d
 Se crearon varias ramas con contenido duplicado, lo que dificultó el seguimiento de cambios y la trazabilidad entre versiones.
 
 Tras detectar este problema y consultar las recomendaciones del profesor, se decidió no eliminar las ramas existentes y comenzar a trabajar con una estructura más ordenada a partir de ese momento, aplicando un flujo de trabajo más coherente.  
-
-## Gestión de diagramas y documentación.  
-
-En las primeras iteraciones, los diagramas de análisis y diseño se subieron únicamente a la wiki, sin estar presentes en la rama correspondiente a la iteración.
-
-Este desajuste provocó que la fecha de subida de algunos diagramas no coincidiera con la planificación original. Aunque este error no pudo corregirse para esas iteraciones, se tuvo en cuenta en las siguientes, subiendo simultáneamente documentación y código según la planificación establecida.  
-
-## Organización de reuniones.  
-
-Inicialmente se creó una página independiente para cada reunión del equipo. Tras recibir recomendaciones en clase, se decidió centralizar toda la información en una única página de reuniones, facilitando así el seguimiento del proyecto y evitando duplicidades.  
-
-## Horas no planificadas inicialmente.  
-
-Durante el desarrollo del proyecto, algunos miembros realizaron tareas de apoyo o asistencia en actividades que no estaban asignadas originalmente en la planificación.
-Estas horas se han contabilizado como horas extra, justificadas por la necesidad de colaboración puntual para garantizar el avance del proyecto.
