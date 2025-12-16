@@ -86,8 +86,8 @@ Desde el rol de soporte técnico y tester, la práctica ha servido para aprender
 
 
 ### Manuel Martín Tembleque  
-Nota estimada: 5
-Desempeño como gestor de configuración muy deficiente y de tester nulo. No se han implementado controles básicos, lo que genera falta de trazabilidad y riesgos operativos. Es imprescindible establecer urgentemente un proceso formal y un repositorio centralizado.
+Nota estimada: 8
+Desempeño como gestor de configuración no completado totalmente. Se han implementado los principales controles básicos como pueden ser la gestión del cambio, la gestión de versiones, la construcción del sistema y la gestión de liberaciones y de entregas. Sin embargo, en la parte de gestión de versiones no se ha realizado un control exhaustivo de la evolución del sistema mediante la trazabilidad de los casos de uso.
 
 ## 📊 Evaluación de la asignatura ISO2
 La asignatura Ingeniería del Software II permite aplicar de forma práctica conceptos fundamentales del desarrollo de software, como la planificación, el trabajo en equipo y el testing.
