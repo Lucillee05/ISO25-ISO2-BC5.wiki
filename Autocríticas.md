@@ -86,8 +86,8 @@ Desde el rol de soporte técnico y tester, la práctica ha servido para aprender
 
 
 ### Manuel Martín Tembleque  
-Nota estimada: 8,5
-Como gestor de configuración y tester, el proyecto ha permitido adquirir experiencia en el uso de Maven y GitHub, así como en la automatización del proceso de testing. La correcta configuración del entorno fue clave para obtener resultados fiables.
+Nota estimada: 5
+Desempeño como gestor de configuración muy deficiente y de tester nulo. No se han implementado controles básicos, lo que genera falta de trazabilidad y riesgos operativos. Es imprescindible establecer urgentemente un proceso formal y un repositorio centralizado.
 
 ## 📊 Evaluación de la asignatura ISO2
 La asignatura Ingeniería del Software II permite aplicar de forma práctica conceptos fundamentales del desarrollo de software, como la planificación, el trabajo en equipo y el testing.
