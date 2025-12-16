@@ -75,3 +75,9 @@ https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2
 
 ### Problema 3 — Pareja 3: Noelia y Roberto
 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3  
+
+## 📌 Autocríticas
+
+Reflexión del grupo sobre el desarrollo de la práctica y el proceso de testing.  
+👉 [[Autocríticas]]
+
