@@ -57,6 +57,20 @@ Autoevaluación y experiencia_ | Reflexión individual de cada miembro al finali
 | Excel - Práctica             | [Enlace]( https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true)                                      |
 | Diagrama de Casos de Uso/ Requisitos             | [Enlace]( https://pruebasaluuclm-my.sharepoint.com/:u:/r/personal/lucia_solis1_alu_uclm_es/Documents/Diagrama_de_casos_de_uso_TrabajoISOII%5BFinal%5D%5B1%5D.vpp?csf=1&web=1&e=LJb3iQ)                                      |
 
+## 🔧 Tecnologías Utilizadas en el Proyecto
+
+A continuación se presentan las principales herramientas y tecnologías empleadas durante el desarrollo del proyecto de **ISO25-ISO2-BC5**, tanto para la implementación, el testing y la documentación del trabajo.
+| 🔨 Herramienta              | 📅 Versión / Uso                     |
+|----------------------------|--------------------------------------|
+| Visual Paradigm            | 17.1                                 |
+| Microsoft Word             | Office 2021                          |
+| Microsoft Excel            | Office 2021                          |
+| Eclipse                    | 2022-09 (4.25.0)                     |
+| Apache Maven               | 3.9.9                                |
+| GitHub                     | Control de versiones y repositorio   |
+| JUnit                      | 5.x                                  |
+| JaCoCo                     | Análisis de cobertura de código      |
+
 
 ## 🧪 Parte Testing
 La planificación de tareas será:  
@@ -80,4 +94,18 @@ https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3
 
 Reflexión del grupo sobre el desarrollo de la práctica y el proceso de testing.  
 👉 [[Autocríticas]]
+
+
+---
+
+---
+
+## ✨ ¡Gracias por visitarnos! ✨
+
+![Gracias por visitarnos](https://th.bing.com/th/id/OIP.zgnp5-zuzY8r_kKOXaKI_wHaEY?o=7&cb=ucfimg2&rm=3&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3)
+
+Esperamos que la documentación presentada en esta wiki haya sido clara y útil para comprender el trabajo realizado en el proyecto **ISO25-ISO2-BC5**.
+
+¡Gracias por su tiempo!
+
 
