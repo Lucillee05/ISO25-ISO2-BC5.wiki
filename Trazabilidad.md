@@ -46,3 +46,36 @@ Gracias a este enfoque:
 
 - Se permite auditar el proyecto de forma clara y ordenada.
 # Plan de errores.  
+
+Este apartado recoge los principales errores, desajustes y decisiones incorrectas detectadas durante el desarrollo del proyecto, así como las acciones llevadas a cabo para corregirlos.
+Los errores se presentan de forma cronológica y reflejan el proceso de aprendizaje del equipo a lo largo del trabajo.
+
+Este apartado comenzó a documentarse a partir del mes de noviembre de 2025, por lo que algunos errores iniciales pueden no tener una fecha exacta.  
+
+## Ajustes en la planificación de iteraciones.  
+
+Durante las primeras semanas del proyecto, el equipo interpretó incorrectamente el número de iteraciones necesarias. Inicialmente se plantearon menos iteraciones de las realmente requeridas, ya que se consideró que la iteración inicial (It0) formaba parte del cómputo general.
+
+Tras una revisión en clase y la consulta del enunciado, se detectó que debía realizarse una iteración por cada integrante del grupo, lo que obligó a rehacer la planificación, el calendario y la distribución de horas para ajustarse correctamente al PUD.  
+
+## Organización inicial del repositorio.  
+
+En las primeras fases del proyecto no se estructuraron correctamente las ramas del repositorio Git.
+Se crearon varias ramas con contenido duplicado, lo que dificultó el seguimiento de cambios y la trazabilidad entre versiones.
+
+Tras detectar este problema y consultar las recomendaciones del profesor, se decidió no eliminar las ramas existentes y comenzar a trabajar con una estructura más ordenada a partir de ese momento, aplicando un flujo de trabajo más coherente.  
+
+## Gestión de diagramas y documentación.  
+
+En las primeras iteraciones, los diagramas de análisis y diseño se subieron únicamente a la wiki, sin estar presentes en la rama correspondiente a la iteración.
+
+Este desajuste provocó que la fecha de subida de algunos diagramas no coincidiera con la planificación original. Aunque este error no pudo corregirse para esas iteraciones, se tuvo en cuenta en las siguientes, subiendo simultáneamente documentación y código según la planificación establecida.  
+
+## Organización de reuniones.  
+
+Inicialmente se creó una página independiente para cada reunión del equipo. Tras recibir recomendaciones en clase, se decidió centralizar toda la información en una única página de reuniones, facilitando así el seguimiento del proyecto y evitando duplicidades.  
+
+## Horas no planificadas inicialmente.  
+
+Durante el desarrollo del proyecto, algunos miembros realizaron tareas de apoyo o asistencia en actividades que no estaban asignadas originalmente en la planificación.
+Estas horas se han contabilizado como horas extra, justificadas por la necesidad de colaboración puntual para garantizar el avance del proyecto.
