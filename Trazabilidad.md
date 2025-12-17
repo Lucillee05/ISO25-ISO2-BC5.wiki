@@ -54,9 +54,7 @@ Los errores se presentan de forma cronológica y reflejan el proceso de aprendiz
 
 ## Ajustes en la planificación de iteraciones.  
 
-Durante las primeras semanas del proyecto, el equipo interpretó incorrectamente el número de iteraciones necesarias. Inicialmente se plantearon menos iteraciones de las realmente requeridas, ya que se consideró que la iteración inicial (It0) formaba parte del cómputo general.
-
-Tras una revisión en clase y la consulta del enunciado, se detectó que debía realizarse una iteración por cada integrante del grupo, lo que obligó a rehacer la planificación, el calendario y la distribución de horas para ajustarse correctamente al PUD.  
+Durante las primeras semanas del proyecto, el equipo interpretó incorrectamente el número de iteraciones necesarias. Inicialmente se plantearon menos iteraciones de las realmente requeridas. Después de varias tutorías con el profesor, pudimos hacer correctamente bien la planificación, el calendario, etc...
 
 ## Organización inicial del repositorio.  
 
