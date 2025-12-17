@@ -50,9 +50,7 @@ Gracias a este enfoque:
 # Plan de errores.  
 
 Este apartado recoge los principales errores, desajustes y decisiones incorrectas detectadas durante el desarrollo del proyecto, así como las acciones llevadas a cabo para corregirlos.
-Los errores se presentan de forma cronológica y reflejan el proceso de aprendizaje del equipo a lo largo del trabajo.
-
-Este apartado comenzó a documentarse a partir del mes de noviembre de 2025, por lo que algunos errores iniciales pueden no tener una fecha exacta.  
+Los errores se presentan de forma cronológica y reflejan el proceso de aprendizaje del equipo a lo largo del trabajo. 
 
 ## Ajustes en la planificación de iteraciones.  
 
