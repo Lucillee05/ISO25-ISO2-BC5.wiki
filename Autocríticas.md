@@ -6,7 +6,8 @@ Este ejercicio tiene como objetivo reflexionar sobre el proceso seguido, los ret
 
 La autoevaluación nos permite analizar en detalle cómo hemos gestionado el proyecto, identificar los aspectos positivos y las áreas de mejora, y asignar de manera justificada una valoración a nuestro desempeño.
 
-Además, sirve como una herramienta para valorar el impacto de la asignatura ISO2 en nuestro desarrollo como futuros ingenieros de software.
+Además, sirve como una herramienta para valorar el impacto de la asignatura ISO2 en nuestro desarrollo como futuros ingenieros de software.  
+
 
 ## 📌 En este espacio encontraréis
 
@@ -92,7 +93,9 @@ Desempeño como gestor de configuración bastante correcto. Se han implementado 
 ## 📊 Evaluación de la asignatura ISO2
 La asignatura Ingeniería del Software II permite aplicar de forma práctica conceptos fundamentales del desarrollo de software, como la planificación, el trabajo en equipo y el testing.
 
-El uso de herramientas profesionales como GitHub, Maven, JUnit y JaCoCo acerca el trabajo realizado a un entorno real, aunque el aprendizaje inicial de estas herramientas puede resultar exigente.
+El uso de herramientas profesionales como GitHub, Maven, JUnit y JaCoCo acerca el trabajo realizado a un entorno real, aunque el aprendizaje inicial de estas herramientas puede resultar exigente.  
+
+Respecto a la coordinación de la asignatura, nos gustaría resaltar las dificultades que hemos encontrado en el seguimiento del trabajo. Desde el primer momento nos ha sido difícil identidicar en qué partes consistía el trabajo teórico y en cuales el laboratorio, llevándonos eso en muchos casos a repetir cosas en ambos, intencambiarlas o incluso no entregarlas. También nos ha costado bastante identificar todos los elementos y partes que debíamos tener para ambos trabajos. Si bien es verdad que consultando a los profesores nos han ayudado a encontrarlas rápido, en la guía docente, documentación y diapositivas no se veían en su mayoría con claridad o no se entendían. 
 
 ## 📌 Consejos para futuros alumnos
 - Definir claramente los roles desde el inicio del proyecto.
