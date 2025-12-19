@@ -196,15 +196,15 @@ Todos los miembros
 
 **👩🏻‍⚖ Orden del Día:**  
 * Desarrollo de la parte de testing. 
-* Solucinar problemas con los repositoeioa y códigos (inacabado).
+* Solucinar problemas con los repositorios y códigos.
 * Actualizar y mejorar la wiki.
 
 **📝 Tareas realizadas durante la sesion: (Nº. Tarea - Responsable - Fecha límite)**  
-* Área de testing 1: Mariam, Carlos y Noelia. 
+* Área de testing 1: Mariam, Carlos, Roberto, y Noelia. 
 * Perfeccionamiento y finalización de la gestión de calidad 2: Lucía. 
 * Perfeccionamiento y finalización de la gestión de configuración 3: Manuel. 
 * Movimiento de documentos y perfeccionamiento de los repositorios de código 4: Noelia. 
-* Creación de tablas y perfeccionamiento de la wiki actua
+* Creación de tablas y perfeccionamiento de la wiki actual 5: Noelia y Lucía. 
 
 **🔎 Observaciones y Supuestos:**  
 * Hemos encontrado bastantes problemas con los códigos y el testing.
