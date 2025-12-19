@@ -42,8 +42,6 @@ Actas de reuniones_ | Registro de reuniones del grupo y acuerdos alcanzados. | [
 
 Iteraciones_ | Planificación detallada por iteraciones del PUD (disciplinas RADIP). | [Iteraciones](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/roberto_martinez9_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B43800E5F-FAA1-46D7-BAC3-E9188294C242%7D&file=Tablas%20Trabajo%20ISO%20II.%20Parte%201.1.xlsx&action=default&mobileredirect=true) 
 
-Autoevaluación y experiencia_ | Reflexión individual de cada miembro al finalizar el Bloque 1. | [Autoevaluacion_Bloque1.pdf](https://github.com/Lucillee05/ISO25-ISO2-BC5/blob/main/docs/Autoevaluacion_Bloque1.pdf) 
-
 
 ## 🔗Enlaces A Documentos
 
@@ -90,6 +88,9 @@ https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2
 ### Problema 3 — Pareja 3: Noelia y Roberto
 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3  
 
+## ⛓️Trazabilidad  
+
+[Trazabilidad](https://github.com/Lucillee05/ISO25-ISO2-BC5/wiki/Trazabilidad)
 ## 📌 Autocríticas
 
 Reflexión del grupo sobre el desarrollo de la práctica y el proceso de testing.  
