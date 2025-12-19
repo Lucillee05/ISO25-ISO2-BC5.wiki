@@ -78,7 +78,7 @@ Desde el rol de diseño e implementación, el proyecto ha supuesto un aprendizaj
 
 ### Mariam Tamayo Sánchez  
 Nota estimada: 9
-El trabajo realizado como diseñadora e implementadora permitió mejorar progresivamente la forma de estructurar el código. La integración posterior de pruebas unitarias ayudó a detectar errores y reforzar el aprendizaje sobre testing.
+El trabajo realizado como diseñadora e implementadora permitió mejorar progresivamente la forma de estructurar el código. La integración posterior de pruebas unitarias ayudó a detectar errores y reforzar el aprendizaje sobre testing. Además, el uso de herramientas Maven y JaCoCo facilitó la validación del código y la evaluación de su calidad mediante los informes de cobertura.
 
 
 ### Roberto Martínez Terriza  
