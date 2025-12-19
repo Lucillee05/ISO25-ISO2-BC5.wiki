@@ -90,7 +90,7 @@ https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3
 
 ## ⛓️Trazabilidad  
 
-[Trazabilidad](https://github.com/Lucillee05/ISO25-ISO2-BC5/wiki/Trazabilidad)
+👉 [Trazabilidad](https://github.com/Lucillee05/ISO25-ISO2-BC5/wiki/Trazabilidad)
 ## 📌 Autocríticas
 
 Reflexión del grupo sobre el desarrollo de la práctica y el proceso de testing.  
